@@ -1,0 +1,1014 @@
+fileFormatVersion: 2
+guid: c5948e9e17ab3814b8f35fb51bc4bd08
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -233899021358878774
+    second: Ammo_Closed_0
+  - first:
+      213: -5025639303151670832
+    second: Ammo_Closed_1
+  - first:
+      213: 6184907706289344359
+    second: Ammo_Closed_2
+  - first:
+      213: -6885490664784745511
+    second: Ammo_Closed_3
+  - first:
+      213: 4096455260664399761
+    second: Ammo_Closed_4
+  - first:
+      213: 2809746559423011320
+    second: Ammo_Closed_5
+  - first:
+      213: 5440534562922087456
+    second: Ammo_Closed_6
+  - first:
+      213: -5562026801206076377
+    second: Ammo_Closed_7
+  - first:
+      213: -4312943262548304180
+    second: Ammo_Closed_8
+  - first:
+      213: 2292108764128887554
+    second: Ammo_Closed_9
+  - first:
+      213: -2122792327519276932
+    second: Ammo_Closed_10
+  - first:
+      213: 6886199407105713496
+    second: Ammo_Closed_11
+  - first:
+      213: -5948960959678294373
+    second: Ammo_Closed_12
+  - first:
+      213: -6216777012739023444
+    second: Ammo_Closed_13
+  - first:
+      213: -3741955231437739761
+    second: Ammo_Closed_14
+  - first:
+      213: -575853524685371764
+    second: Ammo_Closed_15
+  - first:
+      213: 3866831870764633726
+    second: Ammo_Closed_16
+  - first:
+      213: 8752982393111473247
+    second: Ammo_Closed_17
+  - first:
+      213: -8726439041881820008
+    second: Ammo_Closed_18
+  - first:
+      213: 8419541505949884712
+    second: Ammo_Closed_19
+  - first:
+      213: 2367932561859748875
+    second: Ammo_Closed_20
+  - first:
+      213: -7387636800243216822
+    second: Ammo_Closed_21
+  - first:
+      213: 6879613903280406139
+    second: Ammo_Closed_22
+  - first:
+      213: -1562494437944224959
+    second: Ammo_Closed_23
+  - first:
+      213: 5366756782192200345
+    second: Ammo_Closed_24
+  - first:
+      213: -467576248747197297
+    second: Ammo_Closed_25
+  - first:
+      213: 2542669582590317399
+    second: Ammo_Closed_26
+  - first:
+      213: -1571257800219642519
+    second: Ammo_Closed_27
+  - first:
+      213: 154836262174915544
+    second: Ammo_Closed_28
+  - first:
+      213: -4992401758290777047
+    second: Ammo_Closed_29
+  - first:
+      213: 6724373257846333818
+    second: Ammo_Closed_30
+  - first:
+      213: 7204863602649706031
+    second: Ammo_Closed_31
+  - first:
+      213: 5570491795878988180
+    second: Ammo_Closed_32
+  - first:
+      213: 4975251999266872168
+    second: Ammo_Closed_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Ammo_Closed_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 602
+        width: 118
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acfa79e441601ccf0800000000000000
+      internalID: -233899021358878774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ammo_Closed_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 521
+        height: 563
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d927664ea7514ab0800000000000000
+      internalID: -5025639303151670832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ammo_Closed_2
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 557
+        width: 154
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76fc3f13ac435d550800000000000000
+      internalID: 6184907706289344359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ammo_Closed_3
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 614
+        width: 90
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dbac35a8b2d170a0800000000000000
+      internalID: -6885490664784745511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ammo_Closed_4
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 582
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1978e2a0b5889d830800000000000000
+      internalID: 4096455260664399761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ammo_Closed_5
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 580
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f9d84feb993ef620800000000000000
+      internalID: 2809746559423011320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ammo_Closed_6
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 547
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 024c43b1c59a08b40800000000000000
+      internalID: 5440534562922087456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ammo_Closed_7
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 92
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72cd8ead716bfc2b0800000000000000
+      internalID: -5562026801206076377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ammo_Closed_8
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 110
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cced46324f85524c0800000000000000
+      internalID: -4312943262548304180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ammo_Closed_9
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 108
+        width: 28
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2034670e6c43fcf10800000000000000
+      internalID: 2292108764128887554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ammo_Closed_10
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 104
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c70f94a00a35a82e0800000000000000
+      internalID: -2122792327519276932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ammo_Closed_11
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 109
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 855aa0940e1b09f50800000000000000
+      internalID: 6886199407105713496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ammo_Closed_12
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 80
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9655bfa68b017da0800000000000000
+      internalID: -5948960959678294373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ammo_Closed_13
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 64
+        width: 60
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cad50ebae3299b9a0800000000000000
+      internalID: -6216777012739023444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ammo_Closed_14
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 82
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f092db0fa87e11cc0800000000000000
+      internalID: -3741955231437739761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ammo_Closed_15
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 80
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c86c87235482208f0800000000000000
+      internalID: -575853524685371764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ammo_Closed_16
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 52
+        width: 47
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7ec51f591fb9a530800000000000000
+      internalID: 3866831870764633726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ammo_Closed_17
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 62
+        width: 43
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5c68aa7c17d87970800000000000000
+      internalID: 8752982393111473247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ammo_Closed_18
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 80
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 894b8821de575e680800000000000000
+      internalID: -8726439041881820008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ammo_Closed_19
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 68
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 821ecc9146838d470800000000000000
+      internalID: 8419541505949884712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ammo_Closed_20
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 75
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b042bb18e169cd020800000000000000
+      internalID: 2367932561859748875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ammo_Closed_21
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 62
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4e46e7b877d97990800000000000000
+      internalID: -7387636800243216822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ammo_Closed_22
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 59
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7efdd0356c497f50800000000000000
+      internalID: 6879613903280406139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ammo_Closed_23
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 48
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1439fce4697e05ae0800000000000000
+      internalID: -1562494437944224959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ammo_Closed_24
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 42
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99a0c7eebdc8a7a40800000000000000
+      internalID: 5366756782192200345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ammo_Closed_25
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 60
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8c730c01e5d289f0800000000000000
+      internalID: -467576248747197297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ammo_Closed_26
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 60
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7539c738380694320800000000000000
+      internalID: 2542669582590317399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ammo_Closed_27
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 52
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 965b8570b55c13ae0800000000000000
+      internalID: -1571257800219642519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ammo_Closed_28
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 46
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dbf84592c6162200800000000000000
+      internalID: 154836262174915544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ammo_Closed_29
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 48
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92cea0d3d0d67bab0800000000000000
+      internalID: -4992401758290777047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ammo_Closed_30
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 46
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a71211bc9d5c15d50800000000000000
+      internalID: 6724373257846333818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ammo_Closed_31
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 50
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2ea31b0641dcf360800000000000000
+      internalID: 7204863602649706031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ammo_Closed_32
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 46
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 499489d46cc5e4d40800000000000000
+      internalID: 5570491795878988180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ammo_Closed_33
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 30
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86b9a545555ab0540800000000000000
+      internalID: 4975251999266872168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Ammo_Closed_0: -233899021358878774
+      Ammo_Closed_1: -5025639303151670832
+      Ammo_Closed_10: -2122792327519276932
+      Ammo_Closed_11: 6886199407105713496
+      Ammo_Closed_12: -5948960959678294373
+      Ammo_Closed_13: -6216777012739023444
+      Ammo_Closed_14: -3741955231437739761
+      Ammo_Closed_15: -575853524685371764
+      Ammo_Closed_16: 3866831870764633726
+      Ammo_Closed_17: 8752982393111473247
+      Ammo_Closed_18: -8726439041881820008
+      Ammo_Closed_19: 8419541505949884712
+      Ammo_Closed_2: 6184907706289344359
+      Ammo_Closed_20: 2367932561859748875
+      Ammo_Closed_21: -7387636800243216822
+      Ammo_Closed_22: 6879613903280406139
+      Ammo_Closed_23: -1562494437944224959
+      Ammo_Closed_24: 5366756782192200345
+      Ammo_Closed_25: -467576248747197297
+      Ammo_Closed_26: 2542669582590317399
+      Ammo_Closed_27: -1571257800219642519
+      Ammo_Closed_28: 154836262174915544
+      Ammo_Closed_29: -4992401758290777047
+      Ammo_Closed_3: -6885490664784745511
+      Ammo_Closed_30: 6724373257846333818
+      Ammo_Closed_31: 7204863602649706031
+      Ammo_Closed_32: 5570491795878988180
+      Ammo_Closed_33: 4975251999266872168
+      Ammo_Closed_4: 4096455260664399761
+      Ammo_Closed_5: 2809746559423011320
+      Ammo_Closed_6: 5440534562922087456
+      Ammo_Closed_7: -5562026801206076377
+      Ammo_Closed_8: -4312943262548304180
+      Ammo_Closed_9: 2292108764128887554
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
